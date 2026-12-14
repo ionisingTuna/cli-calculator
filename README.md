@@ -25,6 +25,16 @@ python calculator.py 15 / 3
 - Parentheses: `()`
 - Decimals: `.`
 
+## Tests
+
+```bash
+python3 -m unittest -v
+```
+
+Expressions are evaluated with a safe AST-based parser, not `eval`.
+Only the operations listed above are accepted; anything else is
+rejected with an error.
+
 ## Examples
 
 ```
