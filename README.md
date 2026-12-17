@@ -1,5 +1,7 @@
 # cli-calculator
 
+[![CI](https://github.com/ionisingTuna/cli-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/ionisingTuna/cli-calculator/actions/workflows/ci.yml)
+
 A minimalist command-line calculator app.
 
 ## Usage
