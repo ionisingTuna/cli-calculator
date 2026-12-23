@@ -2,6 +2,12 @@
 
 [![CI](https://github.com/ionisingTuna/cli-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/ionisingTuna/cli-calculator/actions/workflows/ci.yml)
 
+[Watch the 8 second promo](promo/promo.mp4)
+
+![Synthetic screenshot of cli-calculator interactive mode with fictional examples](screenshots/interactive-mode.png)
+
+![Synthetic screenshot of cli-calculator command-line mode and supported operations](screenshots/command-line-mode.png)
+
 A minimalist command-line calculator app.
 
 ## Installation
