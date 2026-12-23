@@ -62,3 +62,22 @@ CI runs the test suite on every push and pull request.
 > 15 / 3
 = 5.0
 ```
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A["Command argument or interactive expression"] --> B["calculator.py: parse expression with Python AST"]
+    B --> C["Evaluate supported numeric nodes and operators"]
+    C --> D["Print result or error"]
+```
+
+## Local setup
+
+```mermaid
+flowchart TD
+    A["Python 3.10 or newer"] --> B["python calculator.py"]
+    A --> C["pip install ."]
+    C --> D["cli-calculator command"]
+    A --> E["python -m unittest -v"]
+```
