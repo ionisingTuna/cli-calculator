@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/ionisingTuna/cli-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/ionisingTuna/cli-calculator/actions/workflows/ci.yml)
 
+https://github.com/user-attachments/assets/df0fcb95-c91d-4ed3-8fb6-b01b0714d21f
+
 [Watch the 8 second promo](promo/promo.mp4)
 
 ![Synthetic screenshot of cli-calculator interactive mode with fictional examples](screenshots/interactive-mode.png)
